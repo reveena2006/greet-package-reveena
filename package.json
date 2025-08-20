@@ -1,0 +1,12 @@
+{
+  "name": "greet-package-reveena",   
+  "version": "1.0.0",
+  "description": "A simple Node.js package that greets users",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["greet", "hello", "welcome"],
+  "author": "Reveena",
+  "license": "ISC"
+}
